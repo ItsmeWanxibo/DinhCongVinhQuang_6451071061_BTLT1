@@ -1,0 +1,14 @@
+import 'dart:io';
+
+void main() {
+  print('MSSV: 6451071061');
+  print('Câu 4: Liệt kê tất cả ước số của một số');
+  print('-----------------------------------');
+  stdout.write('Nhập một số: ');
+  int n = int.parse(stdin.readLineSync()!);
+  List<int> uoc = [];
+  for (int i = 1; i <= n; i++) {
+    if (n % i == 0) uoc.add(i);
+  }
+  print('Các ước của $n là: $uoc');
+}
